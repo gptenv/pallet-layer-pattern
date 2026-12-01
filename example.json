@@ -1,0 +1,30 @@
+{
+  "request": {
+    "pallet_mm": [
+      10,
+      10
+    ],
+    "carton_mm": [
+      6,
+      4
+    ],
+    "edge_clearance_mm": 0
+  },
+  "result": {
+    "cartons": 3,
+    "strip_axis": 0,
+    "strips": [
+      {
+        "count": 1,
+        "depth_mm": 6,
+        "cartons_per_strip": 2
+      },
+      {
+        "count": 1,
+        "depth_mm": 4,
+        "cartons_per_strip": 1
+      }
+    ],
+    "remaining_mm": 0
+  }
+}
